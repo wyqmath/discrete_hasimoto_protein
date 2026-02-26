@@ -14,14 +14,11 @@ Determining the three-dimensional structure of a protein from its amino-acid seq
 <p align="center"><em>Effective potential V<sub>eff</sub>[n] along the Cα backbone for eight representative proteins (two per SCOP class). Black: V<sub>re</sub>; red: V<sub>im</sub>. Background shading marks DSSP assignment (pink: helix; cyan: strand; gray: coil). Helical segments form near-constant negative plateaus; strand/coil regions show large-amplitude fluctuations.</em></p>
 
 ```
-@misc{wang2026structuralbarriersdiscretehasimoto,
-      title={Structural barriers of the discrete Hasimoto map applied to protein backbone geometry},
-      author={Yiquan Wang},
-      year={2026},
-      eprint={2602.13160},
-      archivePrefix={arXiv},
-      primaryClass={q-bio.BM},
-      url={https://arxiv.org/abs/2602.13160},
+@article{wang2026structural,
+  title={Structural barriers of the discrete Hasimoto map applied to protein backbone geometry},
+  author={Wang, Yiquan},
+  journal={arXiv preprint arXiv:2602.13160},
+  year={2026}
 }
 ```
 
@@ -35,14 +32,11 @@ The representation of protein backbone geometry through the discrete nonlinear S
 <p align="center"><em>The (φ,ψ)→(κ,τ) mapping. (a) Curvature κ across the Ramachandran plane. (b) Torsion τ with antisymmetric chirality relation. (c) Hasimoto–Ramachandran space with 50 PDB helical chains. (d) Jacobian determinant revealing the ill-conditioned α<sub>R</sub> basin.</em></p>
 
 ```
-@misc{wang2026piecewiseintegrabilitydiscretehasimoto,
-      title={Piecewise integrability of the discrete Hasimoto map for analytic prediction and design of helical peptides},
-      author={Yiquan Wang},
-      year={2026},
-      eprint={2602.16255},
-      archivePrefix={arXiv},
-      primaryClass={q-bio.BM},
-      url={https://arxiv.org/abs/2602.16255},
+@article{wang2026piecewise,
+  title={Piecewise integrability of the discrete Hasimoto map for analytic prediction and design of helical peptides},
+  author={Wang, Yiquan},
+  journal={arXiv preprint arXiv:2602.16255},
+  year={2026}
 }
 ```
 
@@ -55,7 +49,14 @@ Characterizing the precise geometric boundaries of protein secondary structures 
 <p align="center"><img src="paper3.png" width="800"></p>
 <p align="center"><em>Signal-processing framework for secondary structure detection via the discrete Hasimoto map. (a) 3D backbone geometry projected onto a 1D lattice via the discrete Frenet frame. (b) V<sub>re</sub>[n] translates helices into flat DC plateaus (low spectral entropy) and coils into broadband fluctuations, with sub-residue step-like transitions at boundaries. (c) Dual-probe filter bank: the integrability residual E[n] as a high-pass filter detects boundary discontinuities, while the low-frequency energy ratio R<sub>LF</sub> isolates the DC core of ordered helices.</em></p>
 
-*Manuscript in preparation.*
+```
+@article{wang2026spectral,
+  title={Spectral entropy of the discrete Hasimoto effective potential exposes sub-residue geometric transitions in protein secondary structure},
+  author={Wang, Yiquan},
+  journal={arXiv preprint arXiv:2602.21787},
+  year={2026}
+}
+```
 
 ## Repository Structure
 
